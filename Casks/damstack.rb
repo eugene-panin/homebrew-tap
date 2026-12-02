@@ -6,25 +6,25 @@ cask "damstack" do
     end
   end
 
-  version "0.51.0"
+  version "0.52.0"
 
   on_macos do
     on_arm do
-      sha256 "7a6f052143ea27de922d3fc30465c834a2ba9cbe2d0711f669421c17ae5e2fc7"
+      sha256 "b08e1e4b03bbe92f1fc7e1f45fa0a709844dece03ea5438e3cc5c670d415df1e"
       url "https://github.com/eugene-panin/damstack-releases/releases/download/v#{version}/damstack_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1d755891bb9c3b0bedbf5d6cf7b639065b7e14406b6991bb765981c443146e45"
+      sha256 "6a021422718578252d8c9711d7c1587144e22c9081c52f8e184747574dcab745"
       url "https://github.com/eugene-panin/damstack-releases/releases/download/v#{version}/damstack_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8bfea61582ad4b05d704f9ea6d51523794b6bb5749969cff78a475fba6431e55"
+      sha256 "917e2bc5f9ced6f2ac3bc8dd0ac6605468bb3635b83cbd9d772686289c4b1aa3"
       url "https://github.com/eugene-panin/damstack-releases/releases/download/v#{version}/damstack_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bef99aabd8875d474b1954113f32b0cd188a9b74faee96ef4031b5f562fce818"
+      sha256 "23d401a5bac343c99e700ca93ab3283fe6e24a1dbeb7d1ea3106bf7ddf41066c"
       url "https://github.com/eugene-panin/damstack-releases/releases/download/v#{version}/damstack_#{version}_linux_amd64.tar.gz"
     end
   end
